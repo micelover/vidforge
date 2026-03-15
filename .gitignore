@@ -1,8 +1,34 @@
-/env
+# Virtual environments
+fufuenv/
+venv/
+venv-3.10/
+env/
 .env
-/data
-__pycache__
+
+# Secrets & tokens
+token.json
 client_secrets.json
-*.json
+main.py-oauth2.json
+.secrets/
+
+# Generated data
+/data
+
+# Model weights (large files)
+*.pt
+*.safetensors
+asset/
+
+# Python cache
+__pycache__/
+*.py[cod]
+
+# Media output
 *.mp4
-video.mp4
+
+# OS
+.DS_Store
+
+# IDE
+.vscode/
+.idea/
